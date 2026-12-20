@@ -1,0 +1,13 @@
+$kind: http-request
+url: http://localhost:5000/api/tasks
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \    \"title\": \"Complete Web Design assignment\",\r
+
+    \    \"description\": \"Build and test the TaskFlow REST API\"\r
+
+    }"
+order: 1000

@@ -1,0 +1,7 @@
+$kind: http-request
+url: http://localhost:5000/api/tasks/6b1d6e96c5cba3a9af5c02ff
+method: PATCH
+body:
+  type: json
+  content: "{\r\n  \"isCompleted\": true\r\n}"
+order: 4000
